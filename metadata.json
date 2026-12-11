@@ -1,0 +1,6 @@
+{
+  "name": "Auto Watermark & Drive Uploader",
+  "description": "Aplikasi SaaS pemrosesan watermark otomatis resolusi penuh hingga 300+ foto secara batch dengan upload langsung ke folder Google Drive tanpa kompresi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
